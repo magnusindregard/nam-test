@@ -26,6 +26,7 @@ LIVE_PAGES = [
     "/",
     "/samlingen/objekt/NG.M.01387",
     "/utstillinger-og-arrangementer/nasjonalmuseet/utstillinger/2027/frida-kahlo.-mellom-verdener/",
+    "/utstillinger-og-arrangementer/nasjonalmuseet/arrangementer/2026/112/lag-skog-med-kubbe/",
 ]
 LOCAL_PAGES = ["/samlingen/", "/lab/", "/lab/global-block/"]
 PAGES = {p.rstrip("/") or "/" for p in LIVE_PAGES + LOCAL_PAGES}
